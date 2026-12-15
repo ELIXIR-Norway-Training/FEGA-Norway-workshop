@@ -1,18 +1,7 @@
 # FAIR and GDPR-compliant sharing of human-sensitive data: an introduction to FEGA Norway
 
-## Instructor
-
-Kjell Petersen, Eivind Hovig, Pål Sætrom, Federico Bianchini
-
-## Helpers
-
- Pável Vázquez Faci,  Yehia Mokhtar Farag
-
-##
-
-ELIXIR Norway invites you to a one-day workshop on managing and sharing human sensitive data, with a particular focus on the [Federated European Genome-phenome Archive (FEGA)](https://ega-archive.org/about/projects-and-funders/federated-ega/) and the [FEGA Norway](https://ega.elixir.no/) node operated by ELIXIR Norway. This event is part of the [Oslo Bioinformatics Workshop Week (OBiWoW) 2026](https://www.mn.uio.no/bils/english/events/oslo-bioinfomatics-week/oslo-bioinformatics-workshop-week-2026/), where the [OBiWoW programme](https://www.mn.uio.no/bils/english/events/oslo-bioinfomatics-week/oslo-bioinformatics-workshop-week-2026/program/) lists it as *FAIR and GDPR-compliant sharing of human-sensitive data: an introduction to FEGA Norway*.
-
-## Morning seminar (10:00-12:00)
+ELIXIR Norway invites you to a one-day workshop on managing and sharing human sensitive data, with a particular focus on the [Federated European Genome-phenome Archive (FEGA)](https://ega-archive.org/about/projects-and-funders/federated-ega/) and the [FEGA Norway](https://ega.elixir.no/) node operated by ELIXIR Norway.
+## Session 1 (suggested time: 2 hours)
 
 Funders and scientific best practice mandate that research data should be open; that is, as open as possible, as closed as necessary. The [European Health Data Space (EHDS)](https://health.ec.europa.eu/ehealth-digital-health-and-care/european-health-data-space_en) regulation makes this best practice law for health research data, as all such data, along with other health data, should be made available for use in research from 2031.
 
@@ -23,7 +12,7 @@ We will present the Federated EGA network and the FEGA Norway node, which are th
   
 *Lunch break (12:00-12:30)*
 
-## Afternoon hands-on session (12:30-15:00)
+## Session 2: Hands-on (suggested time: 3 hours)
 
 Participants will learn how the Federated EGA metadata model is structured and will go through a complete data submission to FEGA Norway, including preparing the required encrypted files and accompanying metadata. The slides for the hands-on session can be downloaded from this repo ([link](https://github.com/bianchini88/OBiWoW-2026/blob/main/09-Wednesday/fair-and-gdpr-compliant-sharing-of-human-sensitive-data-an-introduction-to-fega-norway/Hands-On%20-%20FEGA%20Norway%20.pdf))
 
@@ -44,12 +33,7 @@ After attending this workshop, learners will:
 
 ## Prerequisites
 
-Please consult the [instruction document](https://github.com/bianchini88/OBiWoW-2026/blob/main/09-Wednesday/fair-and-gdpr-compliant-sharing-of-human-sensitive-data-an-introduction-to-fega-norway/FEGA%20Workshop%20instructions.pdf) provided in this repository. Please contact us at fega-norway-support@elixir.no after generating the account, 
-and do reach out at the same address if you encounter any issues with the remaining procedures. For the workshop, download the test files: 
-* [Testfile1.fq](https://github.com/bianchini88/OBiWoW-2026/blob/main/09-Wednesday/fair-and-gdpr-compliant-sharing-of-human-sensitive-data-an-introduction-to-fega-norway/Testfile1.fq)
-* [Testfile2.fq](https://github.com/bianchini88/OBiWoW-2026/blob/main/09-Wednesday/fair-and-gdpr-compliant-sharing-of-human-sensitive-data-an-introduction-to-fega-norway/Testfile2.fq)
-* [Testfile3.vcf](https://github.com/bianchini88/OBiWoW-2026/blob/main/09-Wednesday/fair-and-gdpr-compliant-sharing-of-human-sensitive-data-an-introduction-to-fega-norway/Testfile3.vcf)
-and the [public key](https://github.com/bianchini88/OBiWoW-2026/blob/main/09-Wednesday/fair-and-gdpr-compliant-sharing-of-human-sensitive-data-an-introduction-to-fega-norway/fega-norway-test.pub.pem)
+Please consult the [instruction document](https://github.com/ELIXIR-Norway-Training/FEGA-Norway-workshop/blob/main/Requirements/FEGAWorkshopInstructions.pdf) provided in this repository. Please contact us at fega-norway-support@elixir.no after generating the account, and do reach out at the same address if you encounter any issues with the remaining procedures. For the workshop, download the test files and the public key. These are all available in the [Data folder](https://github.com/ELIXIR-Norway-Training/FEGA-Norway-workshop/tree/main/Data).
 
 
 
