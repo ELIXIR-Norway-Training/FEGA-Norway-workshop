@@ -19,7 +19,6 @@ Participants will learn how the Federated EGA metadata model is structured and w
 ## Who should attend?
 
 Project PIs, researchers, data managers and support staff who handle or plan to submit human-sensitive data, such as human genomics and other human-related data.
-Learning outcomes
 
 ## Learning outcomes
 
