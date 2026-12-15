@@ -1,6 +1,6 @@
 # FAIR and GDPR-compliant sharing of human-sensitive data: an introduction to FEGA Norway
 
-ELIXIR Norway invites you to a one-day workshop on managing and sharing human-sensitive data, with a particular focus on the [Federated European Genome-phenome Archive (FEGA)](https://ega-archive.org/about/projects-and-funders/federated-ega/) and the [FEGA Norway](https://ega.elixir.no/) node operated by ELIXIR Norway. The slide decks for both sessions are available in the [Presentations folder](https://github.com/ELIXIR-Norway-Training/FEGA-Norway-workshop/tree/main/Presentations)
+ELIXIR Norway invites you to a one-day workshop on managing and sharing human-sensitive data, with a particular focus on the [Federated European Genome-phenome Archive (FEGA)](https://ega-archive.org/about/projects-and-funders/federated-ega/) and the [FEGA Norway](https://ega.elixir.no/) node operated by ELIXIR Norway. The slide decks for both sessions are available in the [Presentations folder](https://github.com/ELIXIR-Norway-Training/FEGA-Norway-workshop/tree/main/Presentations).
 
 ## Session 1 (suggested time: 2 hours)
 
